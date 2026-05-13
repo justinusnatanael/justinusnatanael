@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🌍 I'm based in Indonesia
-✉️ You can contact me at justinus.natanael@gmail.com
-🚀 I'm currently an intern at Yayasan Astra - Yayasan Dharma Bhakti Astra
+🌍 I'm based in Indonesia  
+✉️ You can contact me at justinus.natanael@gmail.com  
+🚀 I'm currently an intern at Yayasan Astra - Yayasan Dharma Bhakti Astra  
 👥 I'm looking to collaborate on AI Projects
