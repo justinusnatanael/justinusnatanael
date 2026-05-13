@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi👋 My name is Justinus Natanael Bensohur
+
+#Data Analyst
 
 <!--
 **justinusnatanael/justinusnatanael** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +16,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🌍 I'm based in Indonesia
+✉️ You can contact me at justinus.natanael@gmail.com
+🚀 I'm currently an intern at Yayasan Astra - Yayasan Dharma Bhakti Astra
+👥 I'm looking to collaborate on AI Projects
